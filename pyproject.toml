@@ -54,7 +54,7 @@ dependencies = [
 desktop = ["dearpygui>=1.11.1"]
 
 [project.urls]
-Homepage = "https://life-experimentalist.github.io/Vectra-180/"
+Homepage = "https://vectra180.vkrishna04.me/"
 Repository = "https://github.com/Life-Experimentalist/Vectra-180"
 Issues = "https://github.com/Life-Experimentalist/Vectra-180/issues"
 Changelog = "https://github.com/Life-Experimentalist/Vectra-180/blob/main/CHANGELOG.md"
