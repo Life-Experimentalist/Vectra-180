@@ -644,3 +644,7 @@ oldest-first in turn — so a run of incidents cannot grow without bound either.
 ## Licence
 
 Apache License 2.0. See [LICENSE.md](LICENSE.md).
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/vectra-180](https://vkrishna04.me/projects/vectra-180).
