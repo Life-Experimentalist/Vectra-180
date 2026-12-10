@@ -1,0 +1,10 @@
+# Vectra-180
+
+> Vectra-180 is a dual-fisheye dashcam for the Raspberry Pi Compute Module, with stereoscopic depth on the side.
+
+It records continuously from a dual-fisheye USB camera, protects the footage around an impact and serves clips to a phone over Wi-Fi. It runs headless as a systemd service. Because the two lenses sit a fixed distance apart it can also compute a depth map, which happens on request and never while a clip is being written. It also runs on other Linux, macOS or Windows machines with a UVC camera.
+
+## Links
+
+- [Live site](https://vectra180.vkrishna04.me/)
+- [GitHub repository](https://github.com/Life-Experimentalist/Vectra-180)
