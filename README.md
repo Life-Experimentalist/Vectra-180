@@ -648,3 +648,7 @@ Apache License 2.0. See [LICENSE.md](LICENSE.md).
 ---
 
 Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/vectra-180](https://vkrishna04.me/projects/vectra-180).
+
+Live site: https://vectra180.vkrishna04.me/
+
+More projects: https://vkrishna04.me/projects
